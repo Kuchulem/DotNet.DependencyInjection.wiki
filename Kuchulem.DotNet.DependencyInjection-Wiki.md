@@ -19,6 +19,7 @@ _Comming soon !_
 
 ## Long demo course
 
+[[go there|./Usage/Long-course.md]]
 If you wish to follow a complete project, [go there](./Usage/Long-course.md)
 
 Short course :
