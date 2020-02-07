@@ -17,11 +17,15 @@ _Comming soon !_
 
 # Use the library
 
+## Class and method reference
+
+Want to jump right in the code ? [It's right there](./Reference/Reference-Home.md)
+
 ## Long demo course
 
 If you wish to follow a complete project, [go there](./Usage/Long-course.md)
 
-Short course :
+## Short course :
 
 Register a dependency :
 
