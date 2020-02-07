@@ -13,18 +13,17 @@ _Comming soon !_
 
 ## From the source
 
-[Installing from the source](./Installation/Install-From-The-Source.md)
+[[Installing from the source|Install-From-The-Source]]
 
 # Use the library
 
 ## Class and method reference
 
-Want to jump right in the code ? [It's right there](./Reference/Reference-Home.md)
+Want to jump right in the code ? [[It's right there|Reference-Home]]
 
 ## Long demo course
 
-[[go there|Long-course]]
-If you wish to follow a complete project, [go there](./Usage/Long-course.md)
+If you wish to follow a complete project, [[go there|Long-course]]
 
 ## Short course :
 
