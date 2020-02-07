@@ -23,6 +23,7 @@ Want to jump right in the code ? [It's right there](./Reference/Reference-Home.m
 
 ## Long demo course
 
+[[go there|Long-course]]
 If you wish to follow a complete project, [go there](./Usage/Long-course.md)
 
 ## Short course :
